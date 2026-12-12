@@ -1,0 +1,22 @@
+{
+  "mod.creativetools.name": "Creative Tools",
+  "mod.creativetools.description": "Инструменты для креатива: дублирование Ctrl+перетаскиванием, умная сортировка и очистка инвентаря.",
+  "screen.creativetools.title": "Creative Tools",
+  "screen.creativetools.hint": "Тумблеры только включают возможность. Действие запускается кнопкой или клавишей.",
+  "button.creativetools.copy.on": "Копирование: ВКЛ (Ctrl + перетащить)",
+  "button.creativetools.copy.off": "Копирование: ВЫКЛ",
+  "button.creativetools.sort.on": "Умная сортировка: ВКЛ",
+  "button.creativetools.sort.off": "Умная сортировка: ВЫКЛ",
+  "button.creativetools.delete.on": "Удаление предметов: ВКЛ",
+  "button.creativetools.delete.off": "Удаление предметов: ВЫКЛ",
+  "button.creativetools.run_sort": "Сортировать [K]",
+  "button.creativetools.clear": "Убрать [X]",
+  "button.creativetools.clear_confirm": "Подтвердить удаление!",
+  "button.creativetools.close": "Закрыть",
+  "tooltip.creativetools.open": "Открыть Creative Tools",
+  "message.creativetools.sort_done": "Инвентарь отсортирован.",
+  "message.creativetools.clear_confirm": "Нажми X ещё раз (или кнопку подтверждения) в течение 5 секунд, чтобы очистить инвентарь.",
+  "message.creativetools.clear_done": "Инвентарь очищен.",
+  "message.creativetools.no_space": "Нет свободного слота в инвентаре.",
+  "message.creativetools.slot_busy": "Этот слот занят другим предметом."
+}

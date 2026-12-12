@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "creativetools",
+  "version": "${version}",
+  "name": "Creative Tools",
+  "description": "Creative-only utility: Ctrl+drag item duplication, smart inventory sort and clear.",
+  "authors": [
+    "Arash"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/creativetools/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.arash.creativetools.client.CreativeToolsClient"
+    ]
+  },
+  "mixins": [
+    "creativetools.mixins.json",
+    {
+      "config": "creativetools.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

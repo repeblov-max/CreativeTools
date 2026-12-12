@@ -1,0 +1,22 @@
+{
+  "mod.creativetools.name": "Creative Tools",
+  "mod.creativetools.description": "Creative-only tools: Ctrl+drag item duplication, smart inventory sort and clear.",
+  "screen.creativetools.title": "Creative Tools",
+  "screen.creativetools.hint": "Toggles only enable features. Actions run with the buttons or hotkeys.",
+  "button.creativetools.copy.on": "Copy: ON  (Ctrl + drag)",
+  "button.creativetools.copy.off": "Copy: OFF",
+  "button.creativetools.sort.on": "Smart sort: ON",
+  "button.creativetools.sort.off": "Smart sort: OFF",
+  "button.creativetools.delete.on": "Clear items: ON",
+  "button.creativetools.delete.off": "Clear items: OFF",
+  "button.creativetools.run_sort": "Sort [K]",
+  "button.creativetools.clear": "Clear [X]",
+  "button.creativetools.clear_confirm": "Confirm clear!",
+  "button.creativetools.close": "Close",
+  "tooltip.creativetools.open": "Open Creative Tools",
+  "message.creativetools.sort_done": "Inventory sorted.",
+  "message.creativetools.clear_confirm": "Press X again (or the confirm button) within 5 seconds to clear the inventory.",
+  "message.creativetools.clear_done": "Inventory cleared.",
+  "message.creativetools.no_space": "No free inventory slot.",
+  "message.creativetools.slot_busy": "That slot is occupied by a different item."
+}
