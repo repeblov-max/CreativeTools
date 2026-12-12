@@ -1,21 +1,21 @@
 # Creative Tools
 
-Fabric-мод для Minecraft 1.21.1. Работает в креативе.
+A Fabric mod for Minecraft 1.21.1. Works in creative mode.
 
-## Скачать
+## Download
 
-JAR лежит в разделе [Releases](https://github.com/repeblov-max/CreativeTools/releases).
+Get the JAR from [Releases](https://github.com/repeblov-max/CreativeTools/releases).
 
-## Установка
+## Installation
 
-1. Fabric Loader для Minecraft 1.21.1.
-2. Fabric API.
-3. Положи JAR в папку `mods`.
+1. Install Fabric Loader for Minecraft 1.21.1.
+2. Install Fabric API.
+3. Put the JAR into the `mods` folder.
 
-## Использование
+## Usage
 
-В креативном инвентаре в правом верхнем углу кнопка `CT`. Она открывает панель с тумблерами.
+In the creative inventory, there is a small `CT` button in the top right corner. It opens a panel with toggles.
 
-- `Ctrl` + перетаскивание предмета в свободный слот: копия предмета.
-- `K`: умная сортировка инвентаря.
-- `X` дважды: удаление предметов.
+- `Ctrl` + drag an item into a free slot: duplicate the item.
+- `K`: smart inventory sort.
+- `X` twice: clear inventory items.
