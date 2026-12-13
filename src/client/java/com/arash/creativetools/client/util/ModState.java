@@ -26,17 +26,18 @@ public final class ModState {
     public static final int BUTTON_H = 20;
     public static final int BUTTON_MARGIN = 6;
 
+    // Creative inventory GUI is 195x136. Button sits to the right of the player preview.
     public static int buttonX(int screenWidth) {
-        return screenWidth - BUTTON_W - BUTTON_MARGIN;
+        return (screenWidth - 195) / 2 + 112;
     }
 
-    public static int buttonY() {
-        return BUTTON_MARGIN;
+    public static int buttonY(int screenHeight) {
+        return (screenHeight - 136) / 2 + 12;
     }
 
-    public static boolean isOverButton(int screenWidth, double mouseX, double mouseY) {
+    public static boolean isOverButton(int screenWidth, int screenHeight, double mouseX, double mouseY) {
         int x = buttonX(screenWidth);
-        int y = buttonY();
+        int y = buttonY(screenHeight);
         return mouseX >= x && mouseX < x + BUTTON_W && mouseY >= y && mouseY < y + BUTTON_H;
     }
 
