@@ -31,6 +31,9 @@ public abstract class CreativeScreenMixin {
     @Inject(method = "render", at = @At("TAIL"))
     private void drawPanelButton(GuiGraphics graphics, int mouseX, int mouseY, float delta,
                                  CallbackInfo ci) {
+        if (!((CreativeModeInventoryScreen) (Object) this).isInventoryOpen()) {
+            return;
+        }
         int x = ModState.buttonX(screenWidth());
         int y = ModState.buttonY(screenHeight());
         int w = ModState.BUTTON_W;
@@ -51,7 +54,8 @@ public abstract class CreativeScreenMixin {
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
     private void openPanel(double mouseX, double mouseY, int button,
                            CallbackInfoReturnable<Boolean> cir) {
-        if (button == 0 && ModState.isOverButton(screenWidth(), screenHeight(), mouseX, mouseY)) {
+        if (button == 0 && ((CreativeModeInventoryScreen) (Object) this).isInventoryOpen()
+                && ModState.isOverButton(screenWidth(), screenHeight(), mouseX, mouseY)) {
             Minecraft mc = Minecraft.getInstance();
             mc.setScreen(new ModPanelScreen(mc.screen));
             cir.setReturnValue(true);
