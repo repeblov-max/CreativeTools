@@ -28,7 +28,7 @@ public final class ModState {
 
     // Creative inventory GUI is 195x136. Button sits to the right of the player preview.
     public static int buttonX(int screenWidth) {
-        return (screenWidth - 195) / 2 + 112;
+        return (screenWidth - 195) / 2 + 165;
     }
 
     public static int buttonY(int screenHeight) {
